@@ -15,7 +15,7 @@ PS C:\Users\Dew\Documents\private\test camera> .\venv\Scripts\Activate.ps1
 Wireless LAN adapter Wi-Fi:
 IPv4 Address. . . . . . . . . . . : 10.139.91.187
 
-Ex: Ionis wifi ^ (on any device): 
+Ex: wifi ^ (on any device): 
 http://10.139.91.187:5000
 
 To run code: 
